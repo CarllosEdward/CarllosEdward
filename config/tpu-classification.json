@@ -1,0 +1,147 @@
+{
+  "_comment": "Mapeamento de códigos TPU/CNJ e palavras-chave para categorias de movimentação. Edite livremente sem alterar código. Os códigos numéricos são os mais comumente observados nos tribunais brasileiros (Tabela Processual Unificada, Resolução CNJ 46/2007) — valide/expanda contra a tabela oficial vigente em www.cnj.jus.br/sgt. O casamento por palavra-chave na descrição funciona como camada robusta adicional, já que nem todo movimento retornado pelo DataJud traz um código TPU preciso ou completo.",
+  "categories": {
+    "sentenca": {
+      "label": "Sentença/Acórdão",
+      "color": "red",
+      "description": "Exige leitura imediata do advogado"
+    },
+    "decisao": {
+      "label": "Decisão/Despacho",
+      "color": "orange",
+      "description": "Ato decisório do magistrado"
+    },
+    "recurso": {
+      "label": "Recurso",
+      "color": "purple",
+      "description": "Interposição ou julgamento de recurso"
+    },
+    "prazo": {
+      "label": "Prazo/Intimação",
+      "color": "yellow",
+      "description": "Intimação, notificação ou contagem de prazo"
+    },
+    "tramite": {
+      "label": "Trâmite interno",
+      "color": "gray",
+      "description": "Movimentação cartorária/administrativa sem ato de mérito"
+    },
+    "outro": {
+      "label": "Outro",
+      "color": "gray",
+      "description": "Não classificado"
+    }
+  },
+  "codigoTpu": {
+    "219": "sentenca",
+    "220": "sentenca",
+    "221": "sentenca",
+    "222": "sentenca",
+    "223": "sentenca",
+    "224": "sentenca",
+    "225": "sentenca",
+    "233": "sentenca",
+    "242": "sentenca",
+    "471": "recurso",
+    "472": "recurso",
+    "460": "recurso",
+    "466": "recurso",
+    "451": "recurso",
+    "456": "recurso",
+    "1046": "recurso",
+    "11009": "decisao",
+    "11010": "decisao",
+    "62": "decisao",
+    "48": "decisao",
+    "193": "prazo",
+    "132": "prazo",
+    "970": "tramite",
+    "26": "tramite",
+    "51": "tramite",
+    "60": "tramite",
+    "85": "tramite",
+    "92": "tramite",
+    "118": "tramite",
+    "123": "tramite",
+    "246": "tramite",
+    "848": "tramite",
+    "22": "tramite"
+  },
+  "keywords": {
+    "sentenca": [
+      "sentença",
+      "sentenca",
+      "acórdão",
+      "acordao",
+      "julgamento procedente",
+      "julgamento improcedente",
+      "extinção do processo",
+      "extincao do processo",
+      "trânsito em julgado",
+      "transito em julgado"
+    ],
+    "decisao": [
+      "decisão",
+      "decisao",
+      "despacho",
+      "decide-se",
+      "defiro",
+      "indefiro",
+      "liminar"
+    ],
+    "recurso": [
+      "recurso",
+      "apelação",
+      "apelacao",
+      "agravo",
+      "embargos de declaração",
+      "embargos de declaracao",
+      "recurso especial",
+      "recurso extraordinário",
+      "recurso extraordinario",
+      "contrarrazões",
+      "contrarrazoes"
+    ],
+    "prazo": [
+      "intimação",
+      "intimacao",
+      "notificação",
+      "notificacao",
+      "prazo",
+      "pauta",
+      "audiência designada",
+      "audiencia designada",
+      "decurso de prazo"
+    ],
+    "tramite": [
+      "juntada",
+      "conclusão",
+      "conclusao",
+      "distribuição",
+      "distribuicao",
+      "remessa",
+      "recebimento",
+      "certidão",
+      "certidao",
+      "autuação",
+      "autuacao",
+      "expedição",
+      "expedicao"
+    ]
+  },
+  "alertKeywords": [
+    "sentença",
+    "sentenca",
+    "suspensão",
+    "suspensao",
+    "trânsito em julgado",
+    "transito em julgado",
+    "pauta",
+    "audiência",
+    "audiencia",
+    "penhora",
+    "leilão",
+    "leilao",
+    "bloqueio"
+  ]
+}

@@ -1,0 +1,68 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client"
+  output   = "../app/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  name         String?
+  createdAt    DateTime @default(now())
+}
+
+model Process {
+  id             String   @id @default(cuid())
+  numeroCnj      String   @unique // normalized, digits only
+  numeroCnjFmt   String // formatted with punctuation, for display
+  cliente        String
+  parteContraria String?
+  tribunal       String
+  responsavel    String?
+  tags           String? // semicolon-separated
+  observacoes    String?
+  lastSyncAt     DateTime?
+  lastViewedAt   DateTime? // used to compute "novidade" badge per user session
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  movements Movement[]
+  syncLogs  SyncLog[]
+
+  @@index([tribunal])
+  @@index([responsavel])
+}
+
+model Movement {
+  id         String   @id @default(cuid())
+  processId  String
+  process    Process  @relation(fields: [processId], references: [id], onDelete: Cascade)
+  dataHora   DateTime
+  codigoTpu  String?
+  descricao  String
+  categoria  String // Sentenca | Decisao | Recurso | Prazo | Tramite | Outro
+  isNew      Boolean  @default(true)
+  syncedAt   DateTime @default(now())
+
+  @@unique([processId, dataHora, descricao])
+  @@index([processId])
+}
+
+model SyncLog {
+  id         String   @id @default(cuid())
+  processId  String
+  process    Process  @relation(fields: [processId], references: [id], onDelete: Cascade)
+  timestamp  DateTime @default(now())
+  status     String // success | error | no_changes
+  mensagem   String?
+  novosCount Int      @default(0)
+
+  @@index([processId])
+}
