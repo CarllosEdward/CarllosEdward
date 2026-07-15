@@ -1,0 +1,33 @@
+# Config do agente de voz do Claude (voz-claude)
+# Fase 1 (MVP): push-to-talk + faster-whisper local + injecao via UI no Claude Desktop.
+
+idioma: pt                       # pt | en | es | fr
+idiomas_suportados: [pt, en, es, fr]
+
+stt:
+  motor: faster-whisper
+  modelo: small                  # tiny | base | small | medium | large-v3 (ajustar ao hardware)
+  device: cpu                    # cpu | cuda
+  compute_type: int8             # int8 | int8_float16 | float16 | float32
+  fallback_nuvem: false          # Fase 3 - nao implementado no MVP
+
+vocabulario:
+  arquivo: vocab_termos.txt
+
+entrega:
+  modo: ui                       # ui (injecao no Claude Desktop) | api (chamada direta a Anthropic API)
+  janela_titulo: "Claude"        # trecho do titulo da janela do Claude Desktop
+  delay_foco_s: 0.3
+  delay_colar_s: 0.2
+  enviar_enter: true
+
+  api:                           # usado somente quando entrega.modo = api
+    modelo: claude-sonnet-5
+    max_tokens: 1024
+
+hotkey:
+  push_to_talk: "ctrl+alt+space" # segure para gravar, solte para transcrever e enviar
+
+log:
+  arquivo: logs/transcricoes.log
+  nivel: INFO

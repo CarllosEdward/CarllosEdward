@@ -1,0 +1,33 @@
+# Vocabulario tecnico de processo (Black Brain Industrial AI)
+# Um termo por linha. Linhas em branco e comentarios (#) sao ignorados.
+# Usado para viesar a transcricao do STT (faster-whisper initial_prompt).
+
+degomagem
+OER
+APC
+HEFA
+macauba
+barg
+NIR
+EFB
+branqueamento
+setpoint
+desvio de cor
+neutralizacao
+esterificacao
+transesterificacao
+biodiesel
+oleo de palma
+oleo vegetal
+caldeira
+planta industrial
+processo produtivo
+controle de processo
+sensor
+atuador
+malha de controle
+temperatura de processo
+pressao de processo
+vazao
+batelada
+bateria de reatores
