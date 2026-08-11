@@ -1,0 +1,19 @@
+caso: "Caldeira 180 t/h, vapor superaquecido 87 bar(g) / 480 °C, caroço de açaí a 20 % de umidade"
+m_v_kg_h: 180000
+p_v_bar_g: 87
+t_v_c: 480
+t_ag_c: 120
+p_tubulao_bar_g: 87
+b_purga: 0.02
+incluir_purga: true
+eta: 0.75
+fuel:
+  nome: "Caroço de açaí"
+  pci_seco_mj_kg: 17.875
+  umidade: 0.20
+  fonte_pci: "ASTM D5865, laudo de 2026-08-05"
+  h_lv_mj_kg: 2.442
+premissas_pendentes:
+  - "Rendimento de 75 % imposto, não medido em campanha"
+  - "PCI de laudo de outro lote"
+  - "Umidade informada, sem medição de turno"

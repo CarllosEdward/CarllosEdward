@@ -1,0 +1,19 @@
+caso: "Caldeira 100 t/h, vapor saturado 100 bar(g), carvão a 10 % de umidade"
+m_v_kg_h: 100000
+p_v_bar_g: 100
+t_v_c: null
+x_v: 1.0
+t_ag_c: 80
+p_tubulao_bar_g: 100
+b_purga: 0.02
+incluir_purga: true
+eta: 0.80
+fuel:
+  nome: "Carvão"
+  pci_seco_mj_kg: 26.0
+  umidade: 0.10
+  fonte_pci: "literatura"
+  h_lv_mj_kg: 2.44
+premissas_pendentes:
+  - "Rendimento de 80 % imposto, não medido em campanha"
+  - "PCI de literatura, sem laudo do lote"

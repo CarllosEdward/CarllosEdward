@@ -1,0 +1,16 @@
+[project]
+name = "mcalc"
+version = "1.0.0"
+description = "Motor de cálculo de balanço térmico de caldeira com IAPWS-IF97"
+requires-python = ">=3.11"
+dependencies = [
+    "iapws>=1.5.5",
+    "pyyaml",
+]
+
+[project.optional-dependencies]
+crosscheck = ["CoolProp"]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
